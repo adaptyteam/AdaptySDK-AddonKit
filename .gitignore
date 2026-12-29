@@ -1,0 +1,9 @@
+.DS_Store
+*.log
+
+# Swift
+.build/
+.swiftpm/
+DerivedData/
+xcuserdata/
+Package.resolved
